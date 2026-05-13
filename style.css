@@ -1,0 +1,37 @@
+body{
+background-color: rgb(206, 201, 193);
+}
+.services-container
+{display: grid;
+    justify-content: center;
+    gap: 20px;
+
+}
+h1{text-align: center;
+    color: aqua;
+}
+.service-card{
+background-color: rgb(99, 157, 175);
+width: 245px;
+padding: 10px;
+box-shadow: 5px 4px 10px;
+border-radius: 19px;
+}
+
+.service-card:hover{
+transform: translateY(10px);
+}
+
+.service-card h2{
+color: turquoise;
+}
+.service-card p{
+font-size: 18px;
+color: blacks;
+}
+button{
+    width: 245px;
+    padding: 10px;
+    box-shadow: 5px 4px 10px;
+    border-radius: 19px;
+}
